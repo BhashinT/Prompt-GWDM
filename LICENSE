@@ -19,10 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-This repository also bundles third-party code that keeps its own licence:
-SASHIMI-W and SASHIMI-C (MIT, Copyright (c) 2026 Shin'ichiro Ando) and
-cusp-halo-relation (MIT, Copyright (c) 2025 Sten Delos). The GLoW dependency is
-not bundled and is licensed GPL-3.0. See THIRD_PARTY_NOTICES.md for details.
