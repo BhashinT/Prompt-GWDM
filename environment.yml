@@ -1,0 +1,17 @@
+# Portable conda environment (from-history deps only). After creating it:
+#   conda activate glow_env
+#   pip install -r requirements.txt
+#   git clone https://github.com/glow-astro/GLoW ../GLoW && (cd ../GLoW && pip install -e .)
+# See MIGRATE.md for the full cross-machine procedure.
+name: glow_env
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - setuptools[version='<74']
+  - gsl
+  - pip
+  - llvm-openmp
+  - libcblas
+  - pip:
+      - -r requirements.txt

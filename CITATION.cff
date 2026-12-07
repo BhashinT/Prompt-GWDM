@@ -1,0 +1,141 @@
+cff-version: 1.2.0
+message: >-
+  If you use Prompt-G(W)DM, please cite the accompanying paper (preferred
+  citation) and the works listed under references, which describe the methods
+  and codes it builds on.
+title: "Prompt-G(W)DM"
+abstract: >-
+  Wave-optics amplification of strongly lensed gravitational waves by warm dark
+  matter subhalos with prompt central cusps. Subhalo populations are drawn from
+  SASHIMI-W, cusps are assigned with the Delos (2025) cusp-halo relation, and the
+  amplification factor F(f) is computed by direct 2D Fresnel integration.
+type: software
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/BhashinT/Prompt-GWDM"
+keywords:
+  - gravitational lensing
+  - wave optics
+  - warm dark matter
+  - prompt cusps
+  - LISA
+authors:
+  - family-names: Thakore
+    given-names: Bhashin
+    affiliation: "Università degli Studi di Torino; INFN Torino; GRAPPA, University of Amsterdam"
+    email: bhashinashish.thakore@unito.it
+  - family-names: Ando
+    given-names: "Shin'ichiro"
+    affiliation: "GRAPPA, University of Amsterdam; Kavli IPMU, University of Tokyo"
+    email: s.ando@uva.nl
+preferred-citation:
+  type: article
+  title: "Wave-Optics Imprints of Warm Dark Matter Subhalos with Prompt Cusps on Strongly Lensed Gravitational Waves"
+  authors:
+    - family-names: Thakore
+      given-names: Bhashin A.
+    - family-names: Ando
+      given-names: "Shin'ichiro"
+  year: 2026
+  identifiers:
+    - type: other
+      value: "arXiv:2609.28626"
+  url: "https://arxiv.org/abs/2609.28626"
+references:
+  - type: article
+    title: "Wave-Optics Imprints of Dark Matter Subhalos on Strongly Lensed Gravitational Waves"
+    authors:
+      - family-names: Ando
+        given-names: "Shin'ichiro"
+    year: 2026
+    identifiers:
+      - type: other
+        value: "arXiv:2603.04267"
+  - type: article
+    title: "Warm Dark Matter Constraints Using Milky-Way Satellite Observations and Subhalo Evolution Modeling"
+    authors:
+      - family-names: Dekker
+        given-names: Ariane
+      - family-names: Ando
+        given-names: "Shin'ichiro"
+      - family-names: Correa
+        given-names: Camila A.
+      - family-names: Ng
+        given-names: Kenny C. Y.
+    journal: "Physical Review D"
+    volume: 106
+    start: 123026
+    year: 2022
+    doi: 10.1103/PhysRevD.106.123026
+  - type: article
+    title: "Modeling evolution of dark matter substructure and annihilation boost"
+    authors:
+      - family-names: Hiroshima
+        given-names: Nagisa
+      - family-names: Ando
+        given-names: "Shin'ichiro"
+      - family-names: Ishiyama
+        given-names: Tomoaki
+    journal: "Physical Review D"
+    volume: 97
+    start: 123002
+    year: 2018
+    doi: 10.1103/PhysRevD.97.123002
+  - type: article
+    title: "Halo Substructure Boosts to the Signatures of Dark Matter Annihilation"
+    authors:
+      - family-names: Ando
+        given-names: "Shin'ichiro"
+      - family-names: Ishiyama
+        given-names: Tomoaki
+      - family-names: Hiroshima
+        given-names: Nagisa
+    journal: "Galaxies"
+    volume: 7
+    start: 68
+    year: 2019
+    doi: 10.3390/galaxies7030068
+  - type: article
+    title: "The mass-concentration-redshift relation of cold and warm dark matter haloes"
+    authors:
+      - family-names: Ludlow
+        given-names: Aaron D.
+      - name: "et al."
+    journal: "Monthly Notices of the Royal Astronomical Society"
+    volume: 460
+    start: 1214
+    end: 1232
+    year: 2016
+    doi: 10.1093/mnras/stw1046
+  - type: article
+    title: "The cusp-halo relation"
+    authors:
+      - family-names: Delos
+        given-names: M. Sten
+    journal: "The Astrophysical Journal"
+    volume: 993
+    start: 93
+    year: 2025
+    doi: 10.3847/1538-4357/ae0625
+  - type: article
+    title: "GLoW: novel methods for wave-optics phenomena in gravitational lensing"
+    authors:
+      - family-names: Villarrubia-Rojo
+        given-names: Hector
+      - family-names: Savastano
+        given-names: Stefano
+      - family-names: Zumalacárregui
+        given-names: Miguel
+      - family-names: Choi
+        given-names: Lyla
+      - family-names: Goyal
+        given-names: Srashti
+      - family-names: Dai
+        given-names: Liang
+      - family-names: Tambalo
+        given-names: Giovanni
+    journal: "Physical Review D"
+    volume: 111
+    start: 103539
+    year: 2025
+    doi: 10.1103/PhysRevD.111.103539

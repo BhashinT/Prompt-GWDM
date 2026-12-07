@@ -1,0 +1,67 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prompt-gwdm"
+version = "0.1.0"
+description = "Wave-optics imprints of WDM subhalos with prompt cusps on strongly lensed gravitational waves"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "Bhashin Thakore", email = "bhashinashish.thakore@unito.it" },
+    { name = "Shin'ichiro Ando", email = "s.ando@uva.nl" },
+]
+keywords = ["gravitational-lensing", "wave-optics", "dark-matter", "LISA", "warm-dark-matter"]
+classifiers = [
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Astronomy",
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+]
+
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "matplotlib>=3.7",
+    "astropy>=5.3",
+    "tqdm>=4.65",
+]
+
+# GLoW is not on PyPI and must be built from source; see README.
+# camb is needed only to regenerate the transfer function from scratch.
+[project.optional-dependencies]
+camb = ["camb>=1.5"]
+dev = ["pytest>=7.4", "ruff>=0.4"]
+
+[project.urls]
+Homepage = "https://github.com/BhashinT/Prompt-GWDM"
+
+[tool.setuptools.packages.find]
+include = ["prompt_gwdm*"]
+
+[tool.setuptools.package-data]
+# Transfer-function tables read by the vendored cusp-halo relation.
+"prompt_gwdm.cusp_halo_relation.mpk_helpers" = ["data/*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B"]
+# zip() over sequences of known-equal length; strict= would only add noise.
+ignore = ["B905"]
+# Vendored upstream code keeps its original style.
+exclude = ["prompt_gwdm/sashimi_c.py", "prompt_gwdm/catalogs.py", "prompt_gwdm/cusp_halo_relation/*", "attic/*"]
+
+[tool.ruff.lint.per-file-ignores]
+# pipeline.py keeps the reference implementation's original formatting: aligned
+# semicolon assignments, and a units instance constructed between import blocks.
+"prompt_gwdm/pipeline.py" = ["E402", "E702"]
+# Figure scripts prepend the repo root to sys.path so they run without installing.
+"scripts/*.py" = ["E402"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

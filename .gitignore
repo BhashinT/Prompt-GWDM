@@ -1,0 +1,25 @@
+# Allowlist: everything is private unless named below. This keeps drafts,
+# third-party papers and local notes out of the public repo even after a
+# careless `git add .`.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/THIRD_PARTY_NOTICES.md
+!/CITATION.cff
+!/pyproject.toml
+!/requirements.txt
+!/environment.yml
+!/prompt_gwdm/
+!/scripts/
+!/tests/
+!/paper_figures/
+
+# Never commit build/cache products, even inside allowed directories.
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.DS_Store

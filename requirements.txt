@@ -1,0 +1,14 @@
+# Runtime dependencies actually imported by prompt_gwdm/ and scripts/.
+# Version floors only; the package has no pinned lockfile.
+#
+# GLoW is NOT here: it is a C extension, is not on PyPI, and must be built from
+# source. See README.md.
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+astropy>=5.3
+tqdm>=4.65
+
+# Optional, only to regenerate the WDM transfer function from scratch
+# (prompt_gwdm/catalogs.py falls back to its fitting formula without it):
+# camb>=1.5
